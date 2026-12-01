@@ -113,3 +113,17 @@ button:active {
 .scientific-buttons button:hover {
     background: #45a049;
 }
+
+.scientific-dropdown{
+    margin:10px 0;
+}
+
+.scientific-dropdown select{
+    width:100%;
+    padding:10px;
+    font-size:16px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    background-color: #f8f9fa;
+    cursor:pointer;
+}
